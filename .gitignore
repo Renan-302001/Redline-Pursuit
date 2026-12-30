@@ -1,0 +1,42 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# IDE e configurações locais
+.idea/
+.vscode/
+
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Banco local de pontuações
+DBScore
+DBScore-journal
+DBScore-wal
+DBScore-shm
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Artefatos de distribuição
+build/
+dist/
+*.spec
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ambientes virtuais adicionais (ex.: .venv313)
+.venv*/
+venv*/
+
+# Metadados de imagens e distribuição local
+photothumb.db
+*.exe
